@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🏋️ Fitness Tracker</h1>
+            <p>Track your daily fitness progress</p>
+        </header>
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Steps</h3>
+                <p id="totalSteps">0</p>
+                <span>steps</span>
+            </div>
+
+            <div class="card">
+                <h3>Workout</h3>
+                <p id="totalWorkout">0</p>
+                <span>minutes</span>
+            </div>
+
+            <div class="card">
+                <h3>Calories</h3>
+                <p id="totalCalories">0</p>
+                <span>kcal</span>
+            </div>
+
+        </section>
+
+        <!-- Progress -->
+        <section class="progress-section">
+            <h2>Daily Progress</h2>
+
+            <div class="progress-item">
+                <div class="progress-label">
+                    <span>Steps Goal</span>
+                    <span id="stepPercent">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="stepProgress"></div>
+                </div>
+            </div>
+
+            <div class="progress-item">
+                <div class="progress-label">
+                    <span>Workout Goal</span>
+                    <span id="workoutPercent">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="workoutProgress"></div>
+                </div>
+            </div>
+
+            <div class="progress-item">
+                <div class="progress-label">
+                    <span>Calories Goal</span>
+                    <span id="caloriePercent">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="calorieProgress"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Add Activity -->
+        <section class="form-section">
+            <h2>Log Fitness Activity</h2>
+
+            <form id="fitnessForm">
+
+                <div class="input-group">
+                    <label>Exercise Type</label>
+                    <input
+                        type="text"
+                        id="exercise"
+                        placeholder="e.g. Running"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label>Steps</label>
+                    <input
+                        type="number"
+                        id="steps"
+                        placeholder="Enter steps"
+                        min="0"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label>Workout Time (minutes)</label>
+                    <input
+                        type="number"
+                        id="workout"
+                        placeholder="Enter minutes"
+                        min="0"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label>Calories Burned</label>
+                    <input
+                        type="number"
+                        id="calories"
+                        placeholder="Enter calories"
+                        min="0"
+                        required
+                    >
+                </div>
+
+                <button type="submit">+ Add Activity</button>
+
+            </form>
+        </section>
+
+        <!-- Activity History -->
+        <section class="history-section">
+            <h2>Activity History</h2>
+
+            <div id="activityList"></div>
+
+            <button id="clearData" class="clear-btn">
+                Clear All Data
+            </button>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
